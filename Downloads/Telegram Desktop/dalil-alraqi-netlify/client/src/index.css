@@ -1,0 +1,372 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LIGHT MODE */
+:root {
+  --button-outline: rgba(0, 0, 0, 0.1);
+  --badge-outline: rgba(0, 0, 0, 0.05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0, 0, 0, 0.03);
+  --elevate-2: rgba(0, 0, 0, 0.08);
+  --background: 45 38% 97%;
+  --foreground: 165 35% 10%;
+  --border: 44 22% 87%;
+  --card: 45 50% 99.5%;
+  --card-foreground: 165 35% 10%;
+  --card-border: 44 24% 88%;
+  --sidebar: 45 30% 95%;
+  --sidebar-foreground: 160 25% 12%;
+  --sidebar-border: 40 18% 86%;
+  --sidebar-primary: 161 72% 24%;
+  --sidebar-primary-foreground: 40 40% 97%;
+  --sidebar-accent: 40 25% 90%;
+  --sidebar-accent-foreground: 160 25% 12%;
+  --sidebar-ring: 161 60% 30%;
+  --popover: 45 50% 99.5%;
+  --popover-foreground: 160 25% 12%;
+  --popover-border: 44 22% 86%;
+  --primary: 161 72% 24%;
+  --primary-foreground: 45 60% 97%;
+  --secondary: 152 22% 93%;
+  --secondary-foreground: 165 35% 14%;
+  --muted: 45 24% 93%;
+  --muted-foreground: 165 12% 36%;
+  --accent: 42 70% 90%;
+  --accent-foreground: 34 60% 24%;
+  --destructive: 0 65% 42%;
+  --destructive-foreground: 0 0% 98%;
+  --input: 44 15% 78%;
+  --ring: 161 60% 30%;
+  --chart-1: 161 72% 26%;
+  --chart-2: 40 70% 46%;
+  --chart-3: 200 40% 40%;
+  --chart-4: 12 55% 48%;
+  --chart-5: 270 25% 45%;
+  --font-sans: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', sans-serif;
+  --font-serif: 'Amiri', serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.85rem;
+  --gold: 40 70% 46%;
+  --gold-soft: 42 75% 92%;
+  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0);
+  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0);
+  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 1px 2px -1px hsl(0 0% 0% / 0);
+  --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 1px 2px -1px hsl(0 0% 0% / 0);
+  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 2px 4px -1px hsl(0 0% 0% / 0);
+  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 4px 6px -1px hsl(0 0% 0% / 0);
+  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 8px 10px -1px hsl(0 0% 0% / 0);
+  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  /* Fallback for older browsers */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(
+    from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(
+    from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(
+    from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(
+    from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(
+    from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(
+    from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(
+    from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+}
+
+.dark {
+  --button-outline: rgba(255, 255, 255, 0.1);
+  --badge-outline: rgba(255, 255, 255, 0.05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255, 255, 255, 0.04);
+  --elevate-2: rgba(255, 255, 255, 0.09);
+  --background: 164 36% 5%;
+  --foreground: 45 25% 92%;
+  --border: 162 22% 15%;
+  --card: 163 30% 8%;
+  --card-foreground: 45 25% 92%;
+  --card-border: 162 22% 13%;
+  --sidebar: 163 30% 7%;
+  --sidebar-foreground: 40 20% 92%;
+  --sidebar-border: 160 12% 16%;
+  --sidebar-primary: 158 58% 44%;
+  --sidebar-primary-foreground: 160 30% 6%;
+  --sidebar-accent: 160 12% 15%;
+  --sidebar-accent-foreground: 40 20% 92%;
+  --sidebar-ring: 158 58% 44%;
+  --popover: 163 30% 9%;
+  --popover-foreground: 40 20% 92%;
+  --popover-border: 162 22% 16%;
+  --primary: 158 58% 42%;
+  --primary-foreground: 164 40% 6%;
+  --secondary: 162 22% 12%;
+  --secondary-foreground: 45 25% 90%;
+  --muted: 162 18% 13%;
+  --muted-foreground: 45 10% 64%;
+  --accent: 40 40% 17%;
+  --accent-foreground: 42 75% 78%;
+  --destructive: 0 62% 50%;
+  --destructive-foreground: 0 0% 98%;
+  --input: 162 16% 22%;
+  --ring: 158 58% 44%;
+  --gold: 42 72% 58%;
+  --gold-soft: 40 40% 14%;
+  --chart-1: 158 58% 46%;
+  --chart-2: 42 72% 58%;
+  --chart-3: 190 50% 55%;
+  --chart-4: 20 70% 60%;
+  --chart-5: 270 40% 65%;
+  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0);
+  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0);
+  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 1px 2px -1px hsl(0 0% 0% / 0);
+  --shadow: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 1px 2px -1px hsl(0 0% 0% / 0);
+  --shadow-md: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 2px 4px -1px hsl(0 0% 0% / 0);
+  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 4px 6px -1px hsl(0 0% 0% / 0);
+  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0), 0px 8px 10px -1px hsl(0 0% 0% / 0);
+  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0);
+
+  /* Fallback for older browsers */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(
+    from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(
+    from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(
+    from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(
+    from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(
+    from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(
+    from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+
+  /* Fallback for older browsers */
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(
+    from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha
+  );
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/**
+ * Using the elevate system.
+ * Automatic contrast adjustment.
+ *
+ * <element className="hover-elevate" />
+ * <element className="active-elevate-2" />
+ *
+ * // Using the tailwind utility when a data attribute is "on"
+ * <element className="toggle-elevate data-[state=on]:toggle-elevated" />
+ * // Or manually controlling the toggle state
+ * <element className="toggle-elevate toggle-elevated" />
+ *
+ * Elevation systems have to handle many states.
+ * - not-hovered, vs. hovered vs. active  (three mutually exclusive states)
+ * - toggled or not
+ * - focused or not (this is not handled with these utilities)
+ *
+ * Even without handling focused or not, this is six possible combinations that
+ * need to be distinguished from eachother visually.
+ */
+@layer utilities {
+  /* Hide ugly search cancel button in Chrome until we can style it properly */
+  input[type='search']::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  /* Placeholder styling for contentEditable div */
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  /* .no-default-hover-elevate/no-default-active-elevate is an escape hatch so consumers of
+   * buttons/badges can remove the automatic brightness adjustment on interactions
+   * and program their own. */
+  .no-default-hover-elevate {
+  }
+
+  .no-default-active-elevate {
+  }
+
+  /**
+   * Toggleable backgrounds go behind the content. Hoverable/active goes on top.
+   * This way they can stack/compound. Both will overlap the parent's borders!
+   * So borders will be automatically adjusted both on toggle, and hover/active,
+   * and they will be compounded.
+   */
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: -1;
+    /* sits behind content but above backdrop */
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  /* Does not work on elements with overflow:hidden! */
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: 999;
+    /* sits in front of content */
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+}
+
+.quran { font-family: 'Amiri Quran', 'Amiri', serif; font-size: 1.6rem; line-height: 2.6; color: hsl(160 30% 10%); }
+.dua-text { font-family: 'Amiri', serif; font-size: 1.3rem; line-height: 2.1; }
+.ayah-num { font-family: 'Amiri', serif; display:inline-flex; align-items:center; justify-content:center; min-width:1.9em; height:1.9em; margin:0 .25em; border-radius:999px; border:1.5px solid hsl(38 62% 45%); color:hsl(38 62% 32%); font-size:.62em; line-height:1; vertical-align:middle; }
+.mushaf { background: hsl(42 50% 98.5%); border: 1px solid hsl(38 40% 80%); box-shadow: inset 0 0 0 4px hsl(42 50% 98.5%), inset 0 0 0 5px hsl(38 45% 75%); }
+.gold { color: hsl(38 62% 34%); }
+.pattern-bg { background-image: radial-gradient(hsl(38 50% 70% / .18) 1px, transparent 1px); background-size: 18px 18px; }
+@media print { .no-print { display:none !important } body { background:white } }
+
+/* ——— الوضع الليلي للنصوص القرآنية ——— */
+.dark .quran { color: hsl(40 25% 90%); }
+.dark .ayah-num { border-color: hsl(38 55% 50%); color: hsl(38 65% 65%); }
+.dark .mushaf { background: hsl(160 18% 8%); border-color: hsl(38 30% 28%); box-shadow: inset 0 0 0 4px hsl(160 18% 8%), inset 0 0 0 5px hsl(38 30% 26%); }
+.dark .gold { color: hsl(38 65% 62%); }
+.dark .pattern-bg { background-image: radial-gradient(hsl(38 40% 50% / .08) 1px, transparent 1px); }
+
+/* ——— تفاعل وحركة ——— */
+html { -webkit-tap-highlight-color: transparent; }
+body, .bg-card, .bg-background, .border { transition: background-color .25s ease, border-color .25s ease, color .25s ease; }
+button, a, [role=radio], [role=tab] { transition: transform .12s ease, background-color .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease; }
+button:not(:disabled):active, a:active { transform: scale(.97); }
+.lift { transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.lift:hover { transform: translateY(-2px); box-shadow: 0 8px 24px -12px hsl(160 40% 15% / .25); }
+.dark .lift:hover { box-shadow: 0 8px 24px -12px hsl(0 0% 0% / .6); }
+@keyframes fade-up { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+.fade-up { animation: fade-up .28s ease both; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ——— الهوية: زمردي مع لمسات ذهبية ونقش هندسي خفيف ——— */
+body {
+  background-image:
+    radial-gradient(1200px 500px at 100% -10%, hsl(161 72% 24% / .07), transparent 60%),
+    radial-gradient(900px 400px at -10% 0%, hsl(40 70% 46% / .07), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23b8892b' stroke-opacity='.10' stroke-width='1'%3E%3Cpath d='M32 14l5.3 12.7L50 32l-12.7 5.3L32 50l-5.3-12.7L14 32l12.7-5.3z'/%3E%3Cpath d='M19.3 19.3h25.4v25.4H19.3z' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+}
+.dark body {
+  background-image:
+    radial-gradient(1200px 500px at 100% -10%, hsl(158 58% 42% / .10), transparent 60%),
+    radial-gradient(900px 400px at -10% 0%, hsl(42 72% 58% / .06), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23d6b25e' stroke-opacity='.06' stroke-width='1'%3E%3Cpath d='M32 14l5.3 12.7L50 32l-12.7 5.3L32 50l-5.3-12.7L14 32l12.7-5.3z'/%3E%3Cpath d='M19.3 19.3h25.4v25.4H19.3z' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+}
+.gold-line { background: linear-gradient(90deg, transparent, hsl(var(--gold) / .7), transparent); height: 1px; }
+.hero-emerald { background: linear-gradient(135deg, hsl(161 72% 20%), hsl(164 60% 14%)); color: hsl(45 60% 96%); position: relative; overflow: hidden; }
+.hero-emerald::after { content: ""; position: absolute; inset: 0; opacity: .14; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23e8c56a' stroke-width='1.2'%3E%3Cpath d='M32 14l5.3 12.7L50 32l-12.7 5.3L32 50l-5.3-12.7L14 32l12.7-5.3z'/%3E%3Cpath d='M19.3 19.3h25.4v25.4H19.3z' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E"); }
+.dark .hero-emerald { background: linear-gradient(135deg, hsl(161 50% 14%), hsl(164 40% 9%)); }
+.text-gold { color: hsl(var(--gold)); }
+.bg-gold-soft { background: hsl(var(--gold-soft)); }
+.ring-gold { box-shadow: 0 0 0 1px hsl(var(--gold) / .45); }
+.card-soft { background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 1.1rem; box-shadow: 0 1px 2px hsl(165 30% 10% / .04), 0 8px 24px -18px hsl(165 40% 12% / .25); }
+.dark .card-soft { box-shadow: 0 8px 24px -18px hsl(0 0% 0% / .6); }
